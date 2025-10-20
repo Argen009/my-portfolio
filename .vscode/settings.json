@@ -1,0 +1,44 @@
+{
+  "editor.quickSuggestions": {
+    "other": false,
+    "comments": false,
+    "strings": true
+  },
+  "[html]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "strings": true,
+      "comments": false
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "emmet.triggerExpansionOnTab": true
+  },
+  "[css]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "strings": true,
+      "comments": false
+    }
+  },
+  "[javascript]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "strings": true,
+      "comments": false
+    },
+    "javascript.suggest.completeFunctionCalls": true
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.inlineSuggest.enabled": false,
+  "editor.hover.enabled": false,
+  "editor.acceptSuggestionOnEnter": "on",
+  "editor.tabCompletion": "on",
+  "editor.parameterHints.enabled": false,
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "html": "html"
+  },
+  "html.autoClosingTags": true,
+  "files.trimTrailingWhitespace": false
+}
